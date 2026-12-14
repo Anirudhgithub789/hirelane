@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: hirelane
+    runtime: node
+    plan: free
+    region: singapore
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: hirelane-db
+          property: connectionString
+      - key: DEMO_MCP_TOKEN
+        generateValue: true
+
+databases:
+  - name: hirelane-db
+    plan: free
+    region: singapore
+    databaseName: hirelane
+    user: hirelane
