@@ -14,20 +14,20 @@ Hirelane is a careers page plus applicant pipeline for small teams. The customer
 
 ## Try it
 
-- **Live app:** `https://<your-render-url>`
+- **Live app:** `https://hirelane-67e5.onrender.com`
 - **Test login:** `demo@hirelane.app` / `hirelane-demo`
-- **Example careers page:** `https://<your-render-url>/c/acme-robotics`
+- **Example careers page:** `https://hirelane-67e5.onrender.com/c/acme-robotics`
 
 ## Connect Claude (MCP)
 
-1. Log in, then open **Connect Claude**. Copy your private connector link. It looks like `https://<your-render-url>/mcp/<token>`.
+1. Log in, then open **Connect Claude**. Copy your private connector link. It looks like `https://hirelane-67e5.onrender.com/mcp/<token>`.
 2. **Claude.ai / Claude Desktop** (Pro, Max, Team or Enterprise):
    1. Go to **Settings → Connectors → Add custom connector**.
    2. Name it `Hirelane`, paste the link and click **Add**. No OAuth is needed.
    3. In a chat, open **+ → Connectors** and switch Hirelane on.
 3. **Claude Code:**
    ```bash
-   claude mcp add --transport http hirelane https://<your-render-url>/mcp/<token>
+   claude mcp add --transport http hirelane https://hirelane-67e5.onrender.com/mcp/<token>
    ```
 4. Ask Claude something like:
    > We're hiring a senior backend engineer in Bengaluru, hybrid, ₹35–45 LPA, Go and Postgres. Write the job post with 4 screening questions and put it on Hirelane as a draft.

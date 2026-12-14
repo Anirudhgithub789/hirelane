@@ -78,5 +78,5 @@ Closing line: *"Claude wrote it and judged it. Hirelane hosted it, collected it 
 ## What to submit
 
 1. **Video:** your Loom or YouTube (unlisted) link.
-2. **Live app:** `https://<your-render-url>`. Test login `demo@hirelane.app` / `hirelane-demo`.
-3. **MCP link:** `https://<your-render-url>/mcp/<token>` (copy it from Connect Claude when logged in as the demo user), plus the steps from the README's "Connect Claude" section.
+2. **Live app:** `https://hirelane-67e5.onrender.com`. Test login `demo@hirelane.app` / `hirelane-demo`.
+3. **MCP link:** `https://hirelane-67e5.onrender.com/mcp/<token>` (copy it from Connect Claude when logged in as the demo user), plus the steps from the README's "Connect Claude" section.
